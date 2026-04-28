@@ -68,7 +68,7 @@ Optional: Deploy via FastAPI.
 ---
 
 ## 📄 License
-MIT
+Apache-2.0
 
 ---
 
